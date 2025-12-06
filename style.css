@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Libertinus+Keyboard&family=Playwrite+ES:wght@100..400&display=swap');
+:root {
+  --main-bg-color: rgb(10, 175, 197);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    height:78px;
+    background: var(--main-bg-color);
+    color: white;
+    border: 2px solid black;
+    font-family: "Playwrite ES", cursive;
+}
+nav{
+    display: flex;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    /* width: 188px; */
+    padding: 0 2px;
+}
+nav ul{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+nav ul li{
+    list-style: none;
+    padding: 0 23px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    font-weight: bolder;
+}
+.search{
+    display: flex;
+    align-items: center;
+
+}
+.search input{
+    width: 500px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    padding: 0 10px;
+    margin: 0 16px 0 16px;
+}
+.search button{
+    /* font-family: "Playwrite ES", cursive; */
+    font-weight:900;
+
+}
+.slider{
+    width: 80vw;
+    margin: 12px auto;
+    align-items: center;
+    /* height: 400px;
+    background: url('slider.jpg');
+    background-size: cover;
+    background-position: center; */
+}
+.product-list{
+    width: 100vw;
+    margin: 12px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.product-item{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+}
+.container{
+    min-height: calc(100vh - 58px - 12vh);
+}
+footer{
+    height: 7vh;
+    background: var(--main-bg-color);
+    color: white;
+    font-family: "Playwrite ES", cursive;
+    padding: 3px;
+    text-align: center;
+}
